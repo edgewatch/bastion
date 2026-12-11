@@ -1,0 +1,345 @@
+Package: bastion-base
+Source: bastion-base
+Version: 1.31.9.1-20261204130739+gitfb334164~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 52036
+Pre-Depends: dpkg (>= 1.16.1), adduser
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.16.2), libfuzzy2 (>= 2.13), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), liblmdb0 (>= 0.9.7), liblua5.4-0 (>= 5.4.6), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libstdc++6 (>= 14), libxml2 (>= 2.8.0), libxslt1.1 (>= 1.1.25), libyajl2 (>= 2.0.4), zlib1g (>= 1:1.1.4), libc6, libssl3, libpcre2-8-0, libpcre2-posix3, zlib1g, libxslt1.1, libgd3, libgeoip1t64 | libgeoip1, libxml2, libcurl4t64 | libcurl4, libyajl2, liblmdb0, liblua5.4-0, libfuzzy2, libmaxminddb0, systemd | systemd-sysv, ca-certificates, openssl, python3:any
+Recommends: logrotate
+Suggests: geoipupdate
+Conflicts: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Replaces: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Provides: httpd, httpd-cgi, nginx, edgewatch-bastion-base
+Filename: pool/main/b/bastion-base/Bastion-base_1.31.9.1-20261204130739+gitfb334164.deb13_amd64.deb
+Size: 9853024
+MD5sum: 94d726fe3fc90df65625ff5bfe3ae753
+SHA1: cacd92ccbf45cb9b1926a74600df52462c798e0a
+SHA256: 316424b6688e57dc813acbb49aef0fbaab00644685737448a2df7bac81ede6fe
+Section: web
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: OpenResty + ModSecurity + AJP + GeoIP2 + headers-more (Edgewatch bastion base)
+ basic OpenResty load balancer stack for Bastion
+ This package provides the base load balancer stack for Edgewatch Bastion.
+ It installs the core OpenResty runtime together with ModSecurity, AJP upstream
+ support, GeoIP2 integration, and HTTP header manipulation capabilities.
+ .
+ The stack is intended to act as the minimal HTTP and HTTPS reverse proxy layer
+ for Bastion deployments, providing traffic routing, WAF inspection, GeoIP-based
+ request metadata, and flexible header processing.
+ .
+ This package contains only the basic load balancer components. It does not
+ provide the Bastion API, clustering, firewall management, telemetry, Wazuh,
+ Redis, certificate automation, or frontend services.
+ .
+    OpenResty 1.29.2.4
+    ModSecurity v3 (v3.0.15) + ModSecurity-nginx (v1.0.4)
+    headers-more-nginx-module (bundled-with-openresty-1.29.2.4)
+    ngx_http_geoip2_module (3.4)
+    nginx_ajp_module (master)
+    ngx_brotli (master)
+    OWASP Core Rule Set (v4.26.0)
+    vhost templates, error templates, proxy profiles, ssl.conf
+    systemd unit, tmpfiles.d y logrotate
+
+Package: bastion-base
+Source: bastion-base
+Version: 1.31.9.1-20261207091734+git51ff295c~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 52040
+Pre-Depends: dpkg (>= 1.16.1), adduser
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.16.2), libfuzzy2 (>= 2.13), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), liblmdb0 (>= 0.9.7), liblua5.4-0 (>= 5.4.6), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libstdc++6 (>= 14), libxml2 (>= 2.8.0), libxslt1.1 (>= 1.1.25), libyajl2 (>= 2.0.4), zlib1g (>= 1:1.1.4), libc6, libssl3, libpcre2-8-0, libpcre2-posix3, zlib1g, libxslt1.1, libgd3, libgeoip1t64 | libgeoip1, libxml2, libcurl4t64 | libcurl4, libyajl2, liblmdb0, liblua5.4-0, libfuzzy2, libmaxminddb0, systemd | systemd-sysv, ca-certificates, openssl, python3:any
+Recommends: logrotate
+Suggests: geoipupdate
+Conflicts: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Replaces: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Provides: httpd, httpd-cgi, nginx, edgewatch-bastion-base
+Filename: pool/main/b/bastion-base/Bastion-base_1.31.9.1-20261207091734+git51ff295c.deb13_amd64.deb
+Size: 9853076
+MD5sum: ea03ff025a055045e98665b0f5849371
+SHA1: 64c6b9a77bf9d84e069386f8bf6e9c56e3859cdf
+SHA256: 3a94ca0af1197960761f7fb6f4a7d571062ef29076bcb276675224f56aa985c3
+Section: web
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: OpenResty + ModSecurity + AJP + GeoIP2 + headers-more (Edgewatch bastion base)
+ basic OpenResty load balancer stack for Bastion
+ This package provides the base load balancer stack for Edgewatch Bastion.
+ It installs the core OpenResty runtime together with ModSecurity, AJP upstream
+ support, GeoIP2 integration, and HTTP header manipulation capabilities.
+ .
+ The stack is intended to act as the minimal HTTP and HTTPS reverse proxy layer
+ for Bastion deployments, providing traffic routing, WAF inspection, GeoIP-based
+ request metadata, and flexible header processing.
+ .
+ This package contains only the basic load balancer components. It does not
+ provide the Bastion API, clustering, firewall management, telemetry, Wazuh,
+ Redis, certificate automation, or frontend services.
+ .
+    OpenResty 1.29.2.4
+    ModSecurity v3 (v3.0.15) + ModSecurity-nginx (v1.0.4)
+    headers-more-nginx-module (bundled-with-openresty-1.29.2.4)
+    ngx_http_geoip2_module (3.4)
+    nginx_ajp_module (master)
+    ngx_brotli (master)
+    OWASP Core Rule Set (v4.26.0)
+    vhost templates, error templates, proxy profiles, ssl.conf
+    systemd unit, tmpfiles.d y logrotate
+
+Package: bastion-base
+Source: bastion-base
+Version: 1.31.9.1-20261211104510+git400b1388~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 52040
+Pre-Depends: dpkg (>= 1.16.1), adduser
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.16.2), libfuzzy2 (>= 2.13), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), liblmdb0 (>= 0.9.7), liblua5.4-0 (>= 5.4.6), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libstdc++6 (>= 14), libxml2 (>= 2.8.0), libxslt1.1 (>= 1.1.25), libyajl2 (>= 2.0.4), zlib1g (>= 1:1.1.4), libc6, libssl3, libpcre2-8-0, libpcre2-posix3, zlib1g, libxslt1.1, libgd3, libgeoip1t64 | libgeoip1, libxml2, libcurl4t64 | libcurl4, libyajl2, liblmdb0, liblua5.4-0, libfuzzy2, libmaxminddb0, systemd | systemd-sysv, ca-certificates, openssl, python3:any
+Recommends: logrotate
+Suggests: geoipupdate
+Conflicts: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Replaces: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Provides: httpd, httpd-cgi, nginx, edgewatch-bastion-base
+Filename: pool/main/b/bastion-base/Bastion-base_1.31.9.1-20261211104510+git400b1388.deb13_amd64.deb
+Size: 9850012
+MD5sum: dbf9e9b333d3a92a5da92d4a50b1d9d0
+SHA1: fbb5567f59b0360d8633fddcb54a17169763052b
+SHA256: b9d6a7a15363883b3230d73b455dc33f024bb9940d0d7820c840b6ae325a3354
+Section: web
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: OpenResty + ModSecurity + AJP + GeoIP2 + headers-more (Edgewatch bastion base)
+ basic OpenResty load balancer stack for Bastion
+ This package provides the base load balancer stack for Edgewatch Bastion.
+ It installs the core OpenResty runtime together with ModSecurity, AJP upstream
+ support, GeoIP2 integration, and HTTP header manipulation capabilities.
+ .
+ The stack is intended to act as the minimal HTTP and HTTPS reverse proxy layer
+ for Bastion deployments, providing traffic routing, WAF inspection, GeoIP-based
+ request metadata, and flexible header processing.
+ .
+ This package contains only the basic load balancer components. It does not
+ provide the Bastion API, clustering, firewall management, telemetry, Wazuh,
+ Redis, certificate automation, or frontend services.
+ .
+    OpenResty 1.29.2.4
+    ModSecurity v3 (v3.0.15) + ModSecurity-nginx (v1.0.4)
+    headers-more-nginx-module (bundled-with-openresty-1.29.2.4)
+    ngx_http_geoip2_module (3.4)
+    nginx_ajp_module (master)
+    ngx_brotli (master)
+    OWASP Core Rule Set (v4.26.0)
+    vhost templates, error templates, proxy profiles, ssl.conf
+    systemd unit, tmpfiles.d y logrotate
+
+Package: bastion-base
+Source: bastion-base
+Version: 1.31.9.1-20261211122817+git62de0873~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 52040
+Pre-Depends: dpkg (>= 1.16.1), adduser
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.16.2), libfuzzy2 (>= 2.13), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), liblmdb0 (>= 0.9.7), liblua5.4-0 (>= 5.4.6), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libstdc++6 (>= 14), libxml2 (>= 2.8.0), libxslt1.1 (>= 1.1.25), libyajl2 (>= 2.0.4), zlib1g (>= 1:1.1.4), libc6, libssl3, libpcre2-8-0, libpcre2-posix3, zlib1g, libxslt1.1, libgd3, libgeoip1t64 | libgeoip1, libxml2, libcurl4t64 | libcurl4, libyajl2, liblmdb0, liblua5.4-0, libfuzzy2, libmaxminddb0, systemd | systemd-sysv, ca-certificates, openssl, python3:any
+Recommends: logrotate
+Suggests: geoipupdate
+Conflicts: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Replaces: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Provides: httpd, httpd-cgi, nginx, edgewatch-bastion-base
+Filename: pool/main/b/bastion-base/Bastion-base_1.31.9.1-20261211122817+git62de0873.deb13_amd64.deb
+Size: 9852320
+MD5sum: c2063d13d4ded9f830fcd8c3ebe4cb99
+SHA1: 8da5234167e2a954c51b1a5aed4b29e6bbf40b88
+SHA256: 177f4d297e035d801f9b30a26401cd3698f97700cdaaf1e91238b7e83646dc6d
+Section: web
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: OpenResty + ModSecurity + AJP + GeoIP2 + headers-more (Edgewatch bastion base)
+ basic OpenResty load balancer stack for Bastion
+ This package provides the base load balancer stack for Edgewatch Bastion.
+ It installs the core OpenResty runtime together with ModSecurity, AJP upstream
+ support, GeoIP2 integration, and HTTP header manipulation capabilities.
+ .
+ The stack is intended to act as the minimal HTTP and HTTPS reverse proxy layer
+ for Bastion deployments, providing traffic routing, WAF inspection, GeoIP-based
+ request metadata, and flexible header processing.
+ .
+ This package contains only the basic load balancer components. It does not
+ provide the Bastion API, clustering, firewall management, telemetry, Wazuh,
+ Redis, certificate automation, or frontend services.
+ .
+    OpenResty 1.29.2.4
+    ModSecurity v3 (v3.0.15) + ModSecurity-nginx (v1.0.4)
+    headers-more-nginx-module (bundled-with-openresty-1.29.2.4)
+    ngx_http_geoip2_module (3.4)
+    nginx_ajp_module (master)
+    ngx_brotli (master)
+    OWASP Core Rule Set (v4.26.0)
+    vhost templates, error templates, proxy profiles, ssl.conf
+    systemd unit, tmpfiles.d y logrotate
+
+Package: bastion-base
+Source: bastion-base
+Version: 1.31.9.1-20261211132145+git87358fc2~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 52040
+Pre-Depends: dpkg (>= 1.16.1), adduser
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.16.2), libfuzzy2 (>= 2.13), libgcc-s1 (>= 3.3), libgd3 (>= 2.1.0~alpha~), libgeoip1t64 (>= 1.6.12), liblmdb0 (>= 0.9.7), liblua5.4-0 (>= 5.4.6), libmaxminddb0 (>= 1.0.2), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.5.0), libstdc++6 (>= 14), libxml2 (>= 2.8.0), libxslt1.1 (>= 1.1.25), libyajl2 (>= 2.0.4), zlib1g (>= 1:1.1.4), libc6, libssl3, libpcre2-8-0, libpcre2-posix3, zlib1g, libxslt1.1, libgd3, libgeoip1t64 | libgeoip1, libxml2, libcurl4t64 | libcurl4, libyajl2, liblmdb0, liblua5.4-0, libfuzzy2, libmaxminddb0, systemd | systemd-sysv, ca-certificates, openssl, python3:any
+Recommends: logrotate
+Suggests: geoipupdate
+Conflicts: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Replaces: nginx, nginx-core, nginx-full, nginx-light, nginx-extras, openresty, edgewatch-bastion-base
+Provides: httpd, httpd-cgi, nginx, edgewatch-bastion-base
+Filename: pool/main/b/bastion-base/Bastion-base_1.31.9.1-20261211132145+git87358fc2.deb13_amd64.deb
+Size: 9850184
+MD5sum: 2139864630400720975628119b5f1686
+SHA1: 33105fd804408258e01cd74333fc606c1a1b8620
+SHA256: 89a42ab43b4b14be928be2e8c5944cb61e89bc5f51bcb874fd0e5398f99c8440
+Section: web
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: OpenResty + ModSecurity + AJP + GeoIP2 + headers-more (Edgewatch bastion base)
+ basic OpenResty load balancer stack for Bastion
+ This package provides the base load balancer stack for Edgewatch Bastion.
+ It installs the core OpenResty runtime together with ModSecurity, AJP upstream
+ support, GeoIP2 integration, and HTTP header manipulation capabilities.
+ .
+ The stack is intended to act as the minimal HTTP and HTTPS reverse proxy layer
+ for Bastion deployments, providing traffic routing, WAF inspection, GeoIP-based
+ request metadata, and flexible header processing.
+ .
+ This package contains only the basic load balancer components. It does not
+ provide the Bastion API, clustering, firewall management, telemetry, Wazuh,
+ Redis, certificate automation, or frontend services.
+ .
+    OpenResty 1.29.2.4
+    ModSecurity v3 (v3.0.15) + ModSecurity-nginx (v1.0.4)
+    headers-more-nginx-module (bundled-with-openresty-1.29.2.4)
+    ngx_http_geoip2_module (3.4)
+    nginx_ajp_module (master)
+    ngx_brotli (master)
+    OWASP Core Rule Set (v4.26.0)
+    vhost templates, error templates, proxy profiles, ssl.conf
+    systemd unit, tmpfiles.d y logrotate
+
+Package: bastion-telemetry
+Version: 0.1.0-20261204131924+gitfb334164~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 16576
+Depends: bastion-base, ca-certificates, debconf (>= 0.5) | debconf-2.0, csync2, curl, certbot, fail2ban
+Recommends: auditd, strongswan-starter
+Filename: pool/main/b/bastion-telemetry/Bastion-telemetry_0.1.0-20261204131924+gitfb334164.deb13_amd64.deb
+Size: 4748460
+MD5sum: 48ed9e6d73f3146adfe100d526733b24
+SHA1: 48dab9be25110bfae18bd338c88d4e4a610a057d
+SHA256: d4b1d5218b401868c3fc1d694689b9cc3d63aeb37dc1070c96f72ff48db2086f
+Section: admin
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: Edgewatch Bastion telemetry / node agent (outbound endpoint client)
+ ew-node-agent and the ewctl CLI. The agent maintains the node's outbound,
+ mutually-authenticated (mTLS) connection to the Edgewatch endpoint server:
+ enrollment, signed config pull + verification, heartbeats, command execution
+ via hooks, and telemetry. Nodes expose no inbound management API.
+ .
+ Requires the bastion-base package (the OpenResty/ModSecurity bastion data
+ plane this agent reports on and reconfigures).
+
+Package: bastion-telemetry
+Version: 0.1.0-20261207092822+git51ff295c~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 16580
+Depends: bastion-base, ca-certificates, debconf (>= 0.5) | debconf-2.0, csync2, curl, certbot, fail2ban
+Recommends: auditd, strongswan-starter
+Filename: pool/main/b/bastion-telemetry/Bastion-telemetry_0.1.0-20261207092822+git51ff295c.deb13_amd64.deb
+Size: 4748752
+MD5sum: 61cba342c500801a284dba98b5a8c335
+SHA1: 3b367cbb7b7c0b9dca274b82e9a22b1b55460838
+SHA256: 5ed3de866f35fcaa325b50fd45eb811dcf3fbb492acafd887825aa705048b246
+Section: admin
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: Edgewatch Bastion telemetry / node agent (outbound endpoint client)
+ ew-node-agent and the ewctl CLI. The agent maintains the node's outbound,
+ mutually-authenticated (mTLS) connection to the Edgewatch endpoint server:
+ enrollment, signed config pull + verification, heartbeats, command execution
+ via hooks, and telemetry. Nodes expose no inbound management API.
+ .
+ Requires the bastion-base package (the OpenResty/ModSecurity bastion data
+ plane this agent reports on and reconfigures).
+
+Package: bastion-telemetry
+Version: 0.1.0-20261211105716+git400b1388~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 16640
+Depends: bastion-base, ca-certificates, debconf (>= 0.5) | debconf-2.0, csync2, curl, certbot, fail2ban
+Recommends: auditd, strongswan-starter
+Filename: pool/main/b/bastion-telemetry/Bastion-telemetry_0.1.0-20261211105716+git400b1388.deb13_amd64.deb
+Size: 4762464
+MD5sum: 1b01e048759b111b1e2f21ba00efb54e
+SHA1: 4b5c2eb80af7fc3c278f9669c836e9e34531d304
+SHA256: 3c7b250281d494eaf9ef567dd76cf39ef134cc13a7325f7b1318108de3c11428
+Section: admin
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: Edgewatch Bastion telemetry / node agent (outbound endpoint client)
+ ew-node-agent and the ewctl CLI. The agent maintains the node's outbound,
+ mutually-authenticated (mTLS) connection to the Edgewatch endpoint server:
+ enrollment, signed config pull + verification, heartbeats, command execution
+ via hooks, and telemetry. Nodes expose no inbound management API.
+ .
+ Requires the bastion-base package (the OpenResty/ModSecurity bastion data
+ plane this agent reports on and reconfigures).
+
+Package: bastion-telemetry
+Version: 0.1.0-20261211123913+git62de0873~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 16640
+Depends: bastion-base, ca-certificates, debconf (>= 0.5) | debconf-2.0, csync2, curl, certbot, fail2ban
+Recommends: auditd, strongswan-starter
+Filename: pool/main/b/bastion-telemetry/Bastion-telemetry_0.1.0-20261211123913+git62de0873.deb13_amd64.deb
+Size: 4763020
+MD5sum: 98c3085816daa378b8f31d2a60389ee2
+SHA1: 9e54340f647034929c6712aaaaf29a7251868742
+SHA256: ccbb066aa47bca2e1bd7ad4ad1416677db49718d99c5ae3d461d4480da481764
+Section: admin
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: Edgewatch Bastion telemetry / node agent (outbound endpoint client)
+ ew-node-agent and the ewctl CLI. The agent maintains the node's outbound,
+ mutually-authenticated (mTLS) connection to the Edgewatch endpoint server:
+ enrollment, signed config pull + verification, heartbeats, command execution
+ via hooks, and telemetry. Nodes expose no inbound management API.
+ .
+ Requires the bastion-base package (the OpenResty/ModSecurity bastion data
+ plane this agent reports on and reconfigures).
+
+Package: bastion-telemetry
+Version: 0.1.0-20261211133300+git87358fc2~deb13
+Architecture: amd64
+Maintainer: Edgewatch Operations <ops@edgewatch.net>
+Installed-Size: 16644
+Depends: bastion-base, ca-certificates, debconf (>= 0.5) | debconf-2.0, csync2, curl, certbot, fail2ban
+Recommends: auditd, strongswan-starter
+Filename: pool/main/b/bastion-telemetry/Bastion-telemetry_0.1.0-20261211133300+git87358fc2.deb13_amd64.deb
+Size: 4763216
+MD5sum: 95454f1f16085225b25401deac73f358
+SHA1: 9f1ac4cfd2a966a0296985177e961dec278801e3
+SHA256: 0ad9386ea92f2a4d189bc5c14ae1385df99bc071d2dfe60c1cf570df3a9fef9a
+Section: admin
+Priority: optional
+Homepage: https://github.com/edgewatch/bastion
+Description: Edgewatch Bastion telemetry / node agent (outbound endpoint client)
+ ew-node-agent and the ewctl CLI. The agent maintains the node's outbound,
+ mutually-authenticated (mTLS) connection to the Edgewatch endpoint server:
+ enrollment, signed config pull + verification, heartbeats, command execution
+ via hooks, and telemetry. Nodes expose no inbound management API.
+ .
+ Requires the bastion-base package (the OpenResty/ModSecurity bastion data
+ plane this agent reports on and reconfigures).
+

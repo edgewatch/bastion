@@ -1,0 +1,17 @@
+Origin: Edgewatch Bastion
+Label: bastion
+Suite: trixie
+Codename: trixie
+Date: Fri, 11 Dec 2026 13:40:46 UTC
+Architectures: amd64
+Components: main
+Description: Edgewatch Bastion APT repository (bastion-base, bastion-telemetry)
+MD5Sum:
+ 8639660ffeccddc9b429c61d7f153777 19540 main/binary-amd64/Packages
+ aa9ddb0de06c3a776896fd0dc6438b6f 2889 main/binary-amd64/Packages.gz
+SHA256:
+ 45547ddf1e843ef8cc5418540f1d54c58262d06517bb5660c2e9c34b5673e687 19540 main/binary-amd64/Packages
+ 5c34d6dbd868d881c81300719f8b1f64a239bfbbf3fc4ae89d3892bc7a3c010d 2889 main/binary-amd64/Packages.gz
+SHA512:
+ cf4d723512f5fdc2c4c8535990f9683dffc7ddaecd866cc8de96381ea122ff0e390694c5913821231e6db454f4b5c7071e7dd865a7c61860f1bedd6c7980e1e8 19540 main/binary-amd64/Packages
+ a95a7a311cb3be26cebad23d10b864c35554937cc45d0b5d0d67cbcea3981cb2da1d4a05fdd5325b285d0b8f5d68bdf8a1e23e67d6c15ef1ecf322ee888dbfa0 2889 main/binary-amd64/Packages.gz
